@@ -1,0 +1,23 @@
+# Dataset (ảnh gốc dung lượng lớn)
+data/
+
+# Model weights đã huấn luyện
+models/*.pt
+models/*.pth
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
